@@ -1,4 +1,5 @@
-import { INTRO_CALL_LINK } from "@/lib/site";
+import MobileMenu from "@/components/MobileMenu";
+import { INTRO_CALL_LINK, NAV_LINKS } from "@/lib/site";
 
 export default function Header() {
   return (
@@ -14,9 +15,12 @@ export default function Header() {
           </picture>
         </a>
         <div className="header-right">
-          <nav className="header-nav">
-            <a href="#pricing">Pricing</a>
-            <a href="#faq">FAQ</a>
+          <nav className="header-nav" aria-label="Sections">
+            {NAV_LINKS.map((link) => (
+              <a key={link.href} href={link.href}>
+                {link.label}
+              </a>
+            ))}
           </nav>
           <a
             className="btn btn-accent btn-small header-cta"
@@ -26,6 +30,7 @@ export default function Header() {
           >
             Book a<span className="header-cta-extra"> free intro</span> call
           </a>
+          <MobileMenu links={NAV_LINKS} />
         </div>
       </div>
     </header>

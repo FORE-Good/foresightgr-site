@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-const ANNOUNCEMENT_DISMISS_KEY = "foresight-announcement-dismissed";
+const ANNOUNCEMENT_DISMISS_KEY = "foresight-announcement-dismissed-v2";
 
 export default function AnnouncementBar() {
   const [visible, setVisible] = useState(true);
@@ -32,8 +32,7 @@ export default function AnnouncementBar() {
     <div className="announcement-bar" id="announcementBar">
       <div className="wrap announcement-inner">
         <span>
-          The FOREsight Intelligence Tool is in development - try it free until
-          Oct 31 and help shape it.
+          Curious about FOREsight? Come and have a look!
         </span>
         <a
           className="announcement-link"
@@ -41,7 +40,7 @@ export default function AnnouncementBar() {
           target="_blank"
           rel="noopener"
         >
-          Try it now
+          Take a look
         </a>
         <button
           className="announcement-close"

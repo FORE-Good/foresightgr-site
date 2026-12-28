@@ -8,7 +8,7 @@
   --text-muted: #55586a;
   --white: #ffffff;
   --radius: 14px;
-  --section-py: clamp(72px, 8vw, 104px);
+  --section-py: clamp(56px, 6vw, 80px);
   --band-py: clamp(56px, 6vw, 64px);
   --font-body: var(--font-inter), "Inter", Arial, Helvetica, sans-serif;
   --font-head: var(--font-poppins), "Poppins", Arial, Helvetica, sans-serif;
@@ -785,7 +785,7 @@ a { color: var(--blue); }
 .hero.hero--light {
   background: var(--bg-light);
   color: var(--text);
-  padding: clamp(64px, 9vw, 104px) 0 clamp(56px, 7vw, 88px);
+  padding: clamp(56px, 7vw, 80px) 0 clamp(48px, 6vw, 64px);
   text-align: center;
 }
 .hero.hero--light h1 {
@@ -960,14 +960,33 @@ section[id] { scroll-margin-top: 76px; }
 }
 
 /* What stays in your hands, as part of the blue band */
-.features { padding-bottom: clamp(16px, 2vw, 24px); }
+.features { padding-bottom: clamp(24px, 3vw, 36px); }
 .stays-with-you {
   background: var(--blue);
   color: var(--white);
-  padding-top: clamp(16px, 2vw, 24px);
+  padding-top: clamp(24px, 3vw, 36px);
   padding-bottom: var(--section-py);
 }
 .stays-with-you .section-title { color: var(--white); }
 .stays-with-you .stays-lead { color: rgba(255, 255, 255, 0.9); }
 .stays-with-you .inclusions-list li.stays-with { color: var(--white); }
 .stays-with-you .inclusions-list li.stays-with::before { background: rgba(255, 255, 255, 0.18); color: var(--accent); }
+
+/* Spacing and card tidy-up (round 2) */
+.footer-cta { padding: var(--section-py) 0; }
+.story .track-copy { max-width: min(100%, 840px); line-height: 1.6; }
+.feature-card--cutout .feature-visual {
+  height: clamp(150px, 50vw, 200px);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+.feature-card--cutout .feature-visual img {
+  width: auto;
+  height: auto;
+  max-width: min(100%, clamp(170px, 60vw, 300px));
+  max-height: 100%;
+  margin: 0;
+  object-fit: contain;
+  object-position: bottom center;
+}

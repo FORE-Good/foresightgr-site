@@ -141,7 +141,7 @@ export default function HomePage() {
 
         <section className="section features" id="what-you-get">
           <div className="wrap">
-            <p className="eyebrow center">What you get</p>
+            <p className="eyebrow center">How it works</p>
             <h2 className="section-title">
               Everything you need to find your way around Parliament
             </h2>

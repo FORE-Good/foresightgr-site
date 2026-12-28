@@ -20,7 +20,7 @@ import { track } from "@/lib/track";
  *   essentials     – tools & intel only, monthly
  *
  * Subscribe now deep-links into the app with plan + band pre-selected.
- * Guided and Campaign Pack at under30k stay Contact us / Calendly.
+ * Every revenue band has a public price, so each card goes straight to checkout.
  * Intro-call CTAs keep Calendly UTMs; analytics via track().
  */
 
@@ -50,7 +50,7 @@ export default function Pricing() {
         eyebrow: "For a moment",
         name: "Campaign Pack",
         summary:
-          "An inquiry, a budget ask, a new minister, an election. Three months of guided support to get through it well.",
+          "An inquiry, a budget ask, a new minister, an election. Three months of guided support to get you through it well.",
         price: pack,
         annual: null,
         items: [
@@ -61,7 +61,7 @@ export default function Pricing() {
           },
           { text: "Written next steps after every session", included: true },
           {
-            text: "Policy Intelligence Tool and Template Library for the full 3 months",
+            text: "Radar and Template Library for the full 3 months",
             included: true,
           },
           {
@@ -80,13 +80,13 @@ export default function Pricing() {
         eyebrow: "For an ongoing rhythm",
         name: "Guided",
         summary:
-          "Advisory and tools, month to month. Build government engagement capability without building a GR team.",
+          "Advice and tools, month to month. Build your confidence in government without hiring a whole government relations team.",
         price: guided,
         annual: guided.annual,
         items: [
           { text: "2 × 30-min advisory sessions a month", included: true },
           { text: "Direct email support", included: true },
-          { text: "Policy Intelligence Tool", included: true },
+          { text: "Radar", included: true },
           { text: "Template Library", included: true },
         ],
         primary: subscribeHref(size, "guided", data),
@@ -100,14 +100,14 @@ export default function Pricing() {
         eyebrow: "Tools to do it yourself",
         name: "Essentials",
         summary:
-          "Intelligence and templates for teams who already know their way around government.",
+          "Radar and templates for teams who already know their way around government.",
         price: {
           amount: formatMoney(data.essentials),
           term: "/month",
         },
         annual: formatMoney(data.essentials * 11),
         items: [
-          { text: "Policy Intelligence Tool", included: true },
+          { text: "Radar", included: true },
           { text: "Template Library", included: true },
           { text: "Advisory sessions", included: false },
         ],
@@ -143,6 +143,10 @@ export default function Pricing() {
       <div className="wrap">
         <p className="eyebrow center">Pricing</p>
         <h2 className="section-title">Three ways to work with us</h2>
+        <p className="section-sub">
+          Priced to your organisation&apos;s size, so expert support is within
+          reach.
+        </p>
 
         <div className="size-tabs" role="tablist" aria-label="Organisation size">
           <span className="size-tabs-label">Your annual revenue:</span>
@@ -231,8 +235,7 @@ export default function Pricing() {
 
         <p className="pricing-note">
           Guided and Essentials are monthly or annual with no lock-in. Change or
-          cancel whenever you need to. Early joiner pricing for organisations
-          who come on board before the end of 2026.{" "}
+          cancel whenever you need to.{" "}
           <a
             href={introCallHref("unsure", size)}
             target="_blank"
